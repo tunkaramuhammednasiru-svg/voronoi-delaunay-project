@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 \# Constructing and Applying Voronoi Diagrams via Divide-and-Conquer
 
 
@@ -590,3 +591,7 @@ The experimental evaluation investigates theoretical complexity against measured
 
 The project provides a foundation for further research and optimization in computational geometry.
 
+=======
+# voronoi-delaunay-project
+Divide-and-Conquer Voronoi Diagrams and Delaunay Triangulation with Euclidean Minimum Spanning Tree Application.
+>>>>>>> 1c4ea567448f942a6962fdcf6afb7d5b75161076
